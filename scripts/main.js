@@ -13,7 +13,7 @@ export const GEMS = [
   { id: "pink",       name: "Pink Tourmaline", background: "#e0218a", edge: "#9e1260", foreground: "#ffffff", outline: "#6b0b41" },
   { id: "topaz",      name: "Topaz",           background: "#ff7a00", edge: "#c45800", foreground: "#ffffff", outline: "#8a3d00" },
   { id: "citrine",    name: "Citrine",         background: "#f2c200", edge: "#c29300", foreground: "#000000", outline: "#fff2b0" },
-  { id: "peridot",    name: "Peridot",         background: "#a6e22e", edge: "#76a81a", foreground: "#000000", outline: "#e4ffb8" },
+  { id: "peridot",    name: "Peridot",         background: "#a6e22e", edge: "#76a81a", foreground: "#ffffff", outline: "#2f5a0a" },
   { id: "emerald",    name: "Emerald",         background: "#0f9d58", edge: "#08693a", foreground: "#ffffff", outline: "#044425" },
   { id: "aquamarine", name: "Aquamarine",      background: "#7fdccf", edge: "#4fb0a3", foreground: "#000000", outline: "#d9fff9" },
   { id: "sapphire",   name: "Sapphire",        background: "#1f4fd1", edge: "#133390", foreground: "#ffffff", outline: "#0b1f5c" },
