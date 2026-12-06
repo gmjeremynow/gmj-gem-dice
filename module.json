@@ -2,7 +2,7 @@
   "id": "gmj-gem-dice",
   "title": "GM Jeremy's Gem Dice",
   "description": "Translucent gem-style dice colors for Dice So Nice!: ruby, diamond, emerald, amethyst, sapphire, citrine and more. Pick one in Dice So Nice! appearance settings.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "authors": [
     {
       "name": "GM Jeremy"
@@ -10,7 +10,7 @@
   ],
   "url": "https://github.com/gmjeremynow/gmj-gem-dice",
   "manifest": "https://github.com/gmjeremynow/gmj-gem-dice/releases/latest/download/module.json",
-  "download": "https://github.com/gmjeremynow/gmj-gem-dice/releases/download/v1.0.1/gmj-gem-dice.zip",
+  "download": "https://github.com/gmjeremynow/gmj-gem-dice/releases/download/v1.0.2/gmj-gem-dice.zip",
   "compatibility": {
     "minimum": "12",
     "verified": "14"

@@ -7,10 +7,8 @@ Translucent, gem-style dice colors for Foundry VTT, made as color sets for [Dice
 | Gem | Ink |
 |---|---|
 | Ruby, Garnet, Rose Quartz, Pink Tourmaline | White |
-| Topaz | White |
-| Citrine | Black |
-| Peridot, Emerald | White |
-| Aquamarine | Black |
+| Topaz, Citrine | White |
+| Peridot, Emerald, Aquamarine | White |
 | Sapphire, Amethyst, Tanzanite, Smoky Quartz | White |
 | Diamond (clear) | Black |
 
